@@ -1,0 +1,17 @@
+
+Author: Brian Wardwell
+Date: December 11th, 2014
+PHP/MySQL Final Project
+Description: This txt file is simple notes to myself conveniently in the same folder that of course will not be in the application. 
+
+
+/* Header must include: all STARTER HTML Tags, link to CSS style sheet, site navigation, logo, and COMMENTS. For this web application, it must also include a link to index.php and ability to click to view all records */
+
+
+/* Footer must include: copyright, date, email address, link to program, site navigation, all ENDING HTML tags.*/
+
+
+/* db_connect.php ONLY contains database connection information. DON'T put mysqli_close() in this file./*
+
+
+/* index.php (setting up as of Dec. 11th) needs to include db_include.php, set up simple style to start, simple HTML to get started. */

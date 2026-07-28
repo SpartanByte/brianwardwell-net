@@ -1,0 +1,189 @@
+/*
+	Author: Brian Wardwell
+	Date: December 17th, 2014
+	Fall 2014 Portfolio Update
+	Description: CSS Styles for Portfolio Update
+	NOTE: This SCSS (SASS) file is being used as a "bandaid" to style new files until I can redesign. 
+	
+*/
+/* SASS VARIABLES: ***** These variable assignments extend until "End Of Variables" */
+ 
+$main-font: 'Oswald', sans-serif;
+$nav-font-size: 1.2em;
+$white-alpha: rgba(255,255,255,.5);
+$white-solid: rgb(255,255,255);
+
+
+/* Border Variables (chunk of four) */
+$border: 2px solid #FFFFFF;
+$border-radius: 10px;
+$webkit-box-shadow: 3px 1px 24px 0px rgba(255,255,255,.8);
+$moz-box-shadow: 3px 1px 24px 0px rgba(255,255,255,.8);
+$box-shadow: 3px 1px 24px 0px rgba(255,255,255,.8);
+
+$nav-backcolor: #000000;
+/* END OF VARIABLES **** SASS VARIABLES ENDING */
+
+body {
+	background-image: url(../images/blur.jpg);
+	color: $white-solid;
+	a {
+		color: #D00000;
+	}
+}
+/* START OF NAVIGATION STYLES */
+#fallNav {
+	list-style: none;
+	background-color: #000000;
+	text-align: center;
+	line-height: 40px;
+	padding-bottom: 40px;
+	border: $border;
+	border-radius: $border-radius;
+	
+	li{
+		color: $white-solid;
+		font-family: $main-font;
+		font-size: $nav-font-size;
+		background-color: #000000;
+		width: 20%;
+		float: left;
+		
+	}
+	a {
+		text-decoration: none;
+		color: $white-solid;
+		transition: .3s background-color;
+		padding: 10px;
+		transition: .3s padding;
+	
+	}
+	a:hover {
+		background-color:	#680000;
+		border: $border;
+		border-radius: $border-radius;
+		-webkit-box-shadow: $webkit-box-shadow;
+		-moz-box-shadow: $moz-box-shadow;
+		box-shadow: $box-shadow;
+		
+	}
+	a.active{
+		background-color: $white-alpha;
+		color: #C8C8C8;
+	}
+}
+/* END OF NAVIGATION STYLES */
+
+/* START OF FOOTER STYLES */
+
+#fallFooter {
+	border: $border;
+	border-radius: $border-radius;
+	color: #000000;
+	background-color: $white-alpha;
+	text-align: center;
+	margin-bottom: 10px;
+	font-family: $main-font;
+	font-size: 1em;
+	margin-top: 20px;
+	a:hover {
+		padding: 5px;
+		color: $white-solid;
+		background-color:	#680000;
+		border: $border;
+		border-radius: $border-radius;
+		-webkit-box-shadow: $webkit-box-shadow;
+		-moz-box-shadow: $moz-box-shadow;
+		box-shadow: $box-shadow;
+	}
+}
+/* END OF FOOTER STYLES */
+/* PHP and MySQL Animation */
+$ani-duration: 3s;
+$ani-name: slidein;
+
+#ani_1 {
+	color: 000000;
+	background-color: $white-alpha;
+	margin-top: 30p%;
+	position:relative;
+	text-align: center;
+	border: $border;
+	border-radius: $border-radius;
+	animation:ani_1 3s;
+	animation-iteration-count: 1;
+	animation-delay: -1s;
+	margin: 10px;
+}
+
+#ani_2 {
+	color: #000000;
+	background-color: $white-alpha;
+	margin-top: 30p%;
+	position:relative;
+	text-align: center;
+	border: $border;
+	border-radius: $border-radius;
+	animation:ani_1 3s;
+	animation-direction: normal;
+	animation-iteration-count: 1;
+	margin: 10px;
+}
+
+#welcome-wrap {
+	background-color: #FFFFFF;
+	padding: 50px;
+	animation:welcome-wrap 3s ease-in-out;
+	animation-delay: -3s;
+	animation-iteration-count: 1;
+}
+	
+@keyframes ani_1 {
+	0% {margin-left: 200%; width: 200%; background-color:  	#180000; }
+	100% {margin-left: 0%; width: 100%; background-color: $white-alpha; }
+}
+/* ASSIGNMENT NAVIGATION for assignments.php */
+#hwNav {
+	padding: 0;
+	width: 50%;
+	list-style: none;
+	background-color: #000000;
+	text-align: center;
+	line-height: 40px;
+	padding-bottom: 40px;
+	border: $border;
+	border-radius: $border-radius;
+	
+	li{
+		margin-left: auto;
+		margin-right: auto;
+		color: $white-solid;
+		font-family: $main-font;
+		font-size: 1em;
+		width: 100%;
+	}
+	a {
+		text-decoration: none;
+		transition: .3s background-color;
+	
+	}
+	a:hover {
+		color: $white-solid;
+		background-color:	#680000;
+		border: $border;
+		border-radius: $border-radius;
+		padding: 5px;
+		
+	}
+	a.active{
+		color: #C8C8C8;
+	}
+	p {
+		font-size: 1em;
+		
+	}
+}
+#oldLinks {
+	list-style: none;
+	font-weight: bold;
+}

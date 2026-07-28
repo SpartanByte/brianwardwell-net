@@ -1,0 +1,6 @@
+
+RewriteEngine on
+RewriteCond %{HTTP_HOST} ^blog\.brianwardwell\.com$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.blog\.brianwardwell\.com$
+RewriteRule ^/?$ "http\:\/\/blog\.brianwardwell\.com\/wp" [R=301,L]
+

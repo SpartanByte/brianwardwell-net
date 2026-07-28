@@ -1,0 +1,297 @@
+/*
+	Author: Brian Wardwell
+	Last Updated: May 31st, 2016
+	Website: brianwardwell.com
+    File: mainstyles.css
+*/
+
+/* GOOGLE FONT @import CODES */
+@import url(http://fonts.googleapis.com/css?family=Hind:400,500,600,700,300);
+
+/* BODY STYLES */
+body {
+  background: url(../images/cream.jpg);
+  background-size: 10%;
+  background-repeat: repeat;
+  font-family: "Oswald", sans-serif; }
+  body a {
+    color: #D00000; }
+
+/* START OF NAVIGATION STYLES */
+#fallNav {
+  position: fixed;
+  left: 0px;
+  bottom: 30px;
+  width: 100%;
+  list-style: none;
+  background-color: #000000;
+  text-align: center;
+  line-height: 40px;
+  border: 1px solid #FFFFFF;
+  border-radius: 10px; }
+  #fallNav li {
+    color: white;
+    font-family: "Oswald", sans-serif;
+    font-size: 0.8em;
+    background-color: #000000;
+    width: 15%;
+    margin-left: -20px;
+    margin-right: -20px;
+    float: left; }
+  #fallNav a {
+    text-decoration: none;
+    color: white;
+    transition: .3s background-color;
+    padding: 10px;
+    transition: .3s padding; }
+  #fallNav a:hover {
+    background-color: #680000;
+    border: 1px solid #FFFFFF;
+    border-radius: 10px;
+    -webkit-box-shadow: 3px 1px 24px 0px rgba(255, 255, 255, 0.8);
+    -moz-box-shadow: 3px 1px 24px 0px rgba(255, 255, 255, 0.8);
+    box-shadow: 3px 1px 24px 0px rgba(255, 255, 255, 0.8); }
+  #fallNav a.active {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #C8C8C8; }
+
+/* END OF NAVIGATION STYLES */
+
+/* TOP BAR STYLES */
+/* #topbar header {
+	background-color: rgba(0,0,0,.7);
+} */
+/* #topbar .logo {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+} 
+#topbar h1 {
+	font-family: 'Hind', sans-serif;
+	font-size: 2em;
+} */
+
+/* INDEX.HTML STYLES FOR "ENTER SITE" */
+#enter {
+	text-align: center;
+	margin-top: auto;
+	margin-bottom: auto;
+	height: 80%;
+	min-width: 80%;
+
+}
+#enter h1{
+	font-family: 'Hind', sans-serif;
+	font-weight: 700;
+	font-size: 3em;
+	padding-bottom: 50px;
+}
+#enter img {
+	padding-top: 50px;
+	clear: both;
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+
+}
+#enter .enterbutton a{
+	font-family: 'Hind', sans-serif;
+	font-size: 3em;
+	font-weight: 200;
+	text-decoration: none;
+	color: #000000;
+	width: 20%;
+}
+#enter .enterbutton {
+	border: 2px solid #FFFFFF;
+	border-radius: 10px;
+	width: 20%;
+	margin-left: auto;
+	margin-right: auto;
+	color: #000000;
+}
+#enter .enterbutton:hover{
+	color: #FFFFFF;
+	border: 2px solid #000000;
+	border-radius: 10px;
+} 
+#enter .entertagline {
+	font-weight: 500;
+	font-size: 1.2em;
+	text-align: center;
+	margin-top: -50px;
+	padding-bottom: 20px;
+}
+/* START OF FOOTER STYLES */
+#upfooter {
+	margin-top: 5px;
+  left: 0px;
+  bottom: 0px;
+  height: auto;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  font-size: .7em;
+  float: right; }
+
+#upfooter #footer-info {
+	float:left;
+}
+
+#upfooter .social img{
+	float: right;
+	transform:rotateY(0deg);
+	transition:all 2s;
+}
+#upfooter .social img:hover{
+	float: right;
+	transform:rotateY(360deg);
+	transition:all 2s;
+}
+/* END OF FOOTER STYLES */
+
+	
+/* HEADER STYLES (for name, logo, and tagline) */
+#header {
+	height: auto;
+	width: 95%;
+	color: rgba(0,0,0,.8);
+	text-align: left;
+	font-family: 'Hind', sans-serif;
+	padding-left: 20px;
+	margin-left: 50px;
+	margin-right: 50px;
+}
+#header .name {
+	font-weight:700;
+	font-size: 3em;
+}
+#header .logo{
+	float: left;
+	margin: left;
+	margin-top: -20px;
+	  -webkit-transition: all 1s ease;
+     -moz-transition: all 1s ease;
+       -o-transition: all 1s ease;
+      -ms-transition: all 1s ease;
+          transition: all 1s ease;
+}
+#header .logo:hover {
+	height: 105px;
+	width: 105px;
+}
+#header .tagline {
+	float: left;
+	font-weight: 400;
+	font-size: 1.1em;
+	width: 30%;
+	padding-right: 15px;
+	padding-left: 25px;
+}
+
+/* CONTAINER STYLES */
+#container {
+	width: 75%;
+	height: auto;
+	padding-bottom: 200px;
+	clear: both;
+	font-family: 'Hind', sans-serif;
+	display: inline-block;
+	margin: 0 auto;
+	margin-left: 50px;
+	margin-right: 50px;
+	padding-bottom: 150px;
+}
+#container h1, h2{
+	text-align: center;
+}
+/*This style only keeps photo on "About" page to the left, so text can wrap around*/
+#container .about {
+	float: left;
+	padding: 10px;
+}
+
+#container .ulIndent{
+	margin-left: 75px;
+}
+/* GRID STYLES */
+/* Applied to mywork.html */
+#container .grid {
+	float: left;
+	padding: 5px;
+	text-align: center;
+}
+
+	/*GROW*/
+#container .grid img {
+  height: 200px;
+  width: 200px;
+  overflow: hidden;
+  margin: 20px;
+  border: 10px solid white;
+
+  -webkit-box-shadow: 5px 5px 5px #111;
+  box-shadow: 5px 5px 5px #111;
+  float: left;
+
+  -webkit-transition: all 1s ease;
+     -moz-transition: all 1s ease;
+       -o-transition: all 1s ease;
+      -ms-transition: all 1s ease;
+          transition: all 1s ease;
+}
+ 
+#container .grid img:hover, .websites img:hover {
+  /*width: 225px;
+  height: 225px;*/
+  -webkit-box-shadow: 0px 0px 36px 16px rgba(210,180,140,1);
+-moz-box-shadow: 0px 0px 36px 16px rgba(210,180,140,1);
+box-shadow: 0px 0px 36px 16px rgba(210,180,140,1);
+
+  -webkit-transition: all 1s ease;
+     -moz-transition: all 1s ease;
+       -o-transition: all 1s ease;
+      -ms-transition: all 1s ease;
+          transition: all 1s ease;
+}
+#container .grid a {
+	color: black;
+	font-size: 1.1em;
+}
+#container .grid a:hover {
+text-shadow: 4px 4px 16px rgba(0,41,92,1);
+  -webkit-transition: all 1s ease;
+     -moz-transition: all 1s ease;
+       -o-transition: all 1s ease;
+      -ms-transition: all 1s ease;
+          transition: all 1s ease;
+}
+input{
+	width: 200px;
+	height: 25px;
+	margin: 10px;
+}
+
+/* OUTGOING LINK STYLES */
+	.outlink {
+		color: #521515;
+		font-weight: 600;
+	}
+	.outlink:hover {
+		color: 	#290A0A;
+		font-weight: 800;
+	}
+.gallerybutton {
+	color: #521515;
+	font-weight: 600;
+	font-size: 1em;
+	margin: 5px;
+	cursor: pointer;
+}
+.gallerybutton:hover {
+	background-color: #521515;
+	color: white;
+	
+	
+}

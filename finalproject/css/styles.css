@@ -1,0 +1,177 @@
+/*
+	Author: Brian Wardwell
+	Date: December 15th, 2014
+	PHP/MySQL Final Project
+	Description: CSS Styles for Web Application
+	
+*/
+body {
+	font-family: 'Oswald', sans-serif;
+	background-color: #C8C8C8;
+}
+
+/* Header styles */ 
+header{
+	color: #000000;
+	background-color:  #FFFFFF;
+	text-align: center;
+	font-family: 'Oswald', sans-serif;
+	font-size: 2.2em;
+	border:2px solid #C8C8C8;
+	border-radius: 15px;
+	padding: 15px;
+}	
+
+/* MAIN Navigation styles */
+#nav {
+	list-style: none;
+	background-color: #000000;
+	text-align: center;
+	margin-top: 15px;
+	margin-bot: -.5px;
+	padding: 0;
+	line-height: 20px;
+
+}
+#nav li {
+	font-family: 'Oswald', sans-serif;
+	font-size: 1.2em;
+	background-color:  #000000;
+	float: left;
+	width: 20%;
+}
+ 
+#nav a {
+	text-decoration: none;
+	color: #fff;
+	transition: .3s background-color;
+}
+ 
+#nav a:hover {
+	background-color: #005f5f;
+	font-size: 1.3em;
+	transition: .3s font-size;
+	border:2px solid #000000;
+	border-radius: 5px;
+	-webkit-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	-moz-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+}
+#nav a.active {
+	background-color: #fff;
+	color: #444;
+	cursor: default;
+}
+
+/* Footer styles */
+#footer {
+	color: #005f5f;
+	background-color: #C8C8C8;
+	text-align: center;
+	margin-top: 10px;
+	margin-bottom: 10px;
+	padding-top: 20px;
+	font-family: 'Oswald', sans-serif;
+	font-size: 1.2em;
+	height: auto;
+	border:2px solid #C8C8C8;
+	border-radius: 15px;
+}
+#footer a:hover {
+	font-size: 1.1em;
+	text-shadow: 2px 2px 2px #005f5f;
+	transition: .5s text-shadow;
+	transition: .5s font-size;
+}
+h1 {
+	color: #005f5f;
+	text-align: center;
+	font-size: 1.8em;
+	font-family: 'Oswald', sans-serif;
+	background-color: #C8C8C8;
+	clear: both;
+	border:2px solid #C8C8C8;
+	border-radius: 15px;
+	padding-top: 20px;
+}
+/* Styles for the Database Table */
+tbody, th,tr,td, caption  {
+	padding:-1px;margin:0px;
+	font-size: .9em;
+	text-align: center;
+	line-height: 20px;
+	background-color: #CCE6FF;
+	border: 1px solid #005f5f;
+	border-radius: 3px;
+}
+input, textarea {
+	border:1.5px inset #686868;
+	border-radius: 5px;
+	line-height: 1.5em;
+}
+/* Button Styles with button animation below */
+#button{
+	margin: 0;
+	padding: 0;
+	font-size: 1em;
+	height: 50px;
+	width: 150px;
+	border: 5px double #686868;
+	border-radius: 5px;
+	background-color: #CCE6FF;
+}
+#button:hover {
+	height: 75px;
+	width: 200px;
+	font-size: 1.3em;
+	margin-left: 50px;
+	transition: .8s height;
+	transition: .8s width;
+	transition: .8s font-size;
+	transition: .8s margin-left;
+	border:5px solid #000000;
+	border-radius: 5px;
+	-webkit-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	-moz-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+
+}
+/* These styles for "Welcome" on index.php only */
+/* #welcome1 = normal #welcome2 = delayed, slower */
+/* Newest Chrome is not supporting keyframes (or broken). I have it correct, but have been having Chrome troubles even in normal use*/
+#welcome1 {
+	padding: 10px;
+	border:2px solid #FFFFFF;
+	border-radius: 5px;
+	-webkit-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	-moz-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	animation-duration: 1s;
+	animation-name: slidein;
+	animation-direction: normal;
+}
+@keyframes slidein {
+  from {
+    margin-left: 100%;
+    width: 300%; 
+  }
+  
+
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+}
+/* welcome2 is line two moving in opposite direction and slightly delayed */
+#welcome2 {
+	padding: 10px;
+	border:2px solid #FFFFFF;
+	border-radius: 5px;
+	-webkit-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	-moz-box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	box-shadow: 3px 1px 24px 5px rgba(0,0,0,0.8);
+	animation-duration: 3s;
+	animation-name: slidein;
+	animation-direction: alternate;
+}
+

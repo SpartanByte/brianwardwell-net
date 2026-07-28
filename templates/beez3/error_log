@@ -1,0 +1,4 @@
+[17-Feb-2025 14:05:11 America/Chicago] PHP Fatal error:  Uncaught Error: Class "JText" not found in /home2/lp8345gv/brianwardwell.net/templates/beez3/jsstrings.php:10
+Stack trace:
+#0 {main}
+  thrown in /home2/lp8345gv/brianwardwell.net/templates/beez3/jsstrings.php on line 10

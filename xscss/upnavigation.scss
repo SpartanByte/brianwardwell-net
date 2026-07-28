@@ -1,0 +1,130 @@
+/* SASS VARIABLES: ***** These variable assignments extend until "End Of Variables" */
+/* These variables only show in the mainstyles.scss file */
+ 
+$main-font: 'Oswald', sans-serif;
+$nav-font-size: .8em;
+$white-alpha: rgba(255,255,255,.5);
+$white-solid: rgb(255,255,255);
+$barcolor: rgb(0, 0, 0);
+$menucolor: rgb(40, 40, 40);
+$submenucolor: rgb(85, 85, 85);
+$activecolor: rgb(96, 123, 139);
+
+/* END OF VARIABLES **** SASS VARIABLES ENDING */
+
+
+ * { margin: 0; padding: 0; border: 0; }
+ 
+ 
+#upnav{ position: fixed;
+left:0px;
+bottom:15px;
+height:50px;
+background-color: $barcolor;
+text-align: center;
+line-height: 40px; 
+width: 100%;
+padding-bottom: 10px;
+}
+
+#upnav > li {
+    color: $white-solid;
+    font-family: $main-font;
+    font-size: $nav-font-size;
+    background-color: $barcolor;
+    list-style-type:none;
+    float:left; display:block;
+    margin:0px 10px;
+    position: relative;
+    padding:10px;
+    width:100px;
+}
+/* End of bottom level of navigation */
+#upnav > li ul {
+    position:absolute;
+    bottom: 100%; /* This style keeps it above the menu option. Leave it 100% Please */
+}
+#upnav li:hover > ul {
+    display:block;
+}
+#upnav > li:hover{ /* Showing "drop up" menu on hover */
+    -moz-border-radius:10px;
+    -webkit-border-radius:10px;
+    -webkit-transition: all 0.2s;
+    -moz-transition: all 0.2s;
+    -ms-transition: all 0.2s;
+    -o-transition: all 0.2s;
+    transition: all 0.2s;
+}
+#upnav li ul{
+    margin:0px;
+    padding:0px;
+    display:none;
+}
+#upnav li ul li{
+    color: $white-solid;
+    font-family: $main-font;
+    font-size: $nav-font-size;
+    background-color: $menucolor;
+    list-style: none;
+    width: 100%;
+    float: left;
+
+}
+/* Top of navigation, with anchor below */
+#upnav li ul li a{
+    display:block;
+    padding:5px 10px;
+    color:#bdb49f;
+    text-decoration:none;
+    transition: .3s background-color;
+    transition: .3s padding;
+ }
+#upnav li ul li:hover a {
+    background-color: $activecolor;
+}
+#upnav li span{
+    cursor:pointer;
+    margin:0px 10px;
+    font-weight:bold;
+}
+
+#upfooter {
+    font: $main-font;
+    font-size: $nav-font-size;
+    position: fixed;
+    bottom:0px;
+    height:auto;
+    color: $white-solid;
+    background-color: $barcolor;
+    text-align: center;
+    line-height: auto;
+    width: 100%; 
+}
+#upfooter p{
+    color: $white-solid;
+    padding: 5px;
+}
+#upfooter a {
+    color: $white-solid;
+    text-align: left;
+}
+/* **********************************************************************
+STILL WORKING ON GETTING THIS ANIMATION RIGHT. WILL FUNCTION (LIVE) WITHOUT IT 
+UNTIL PERFECTED
+****************************** */ 
+
+/* Chrome, Safari, Opera */
+@-webkit-keyframes showmenu {
+    from {opacity: 0%;}
+    to {opacity: 100%;
+        background-color: yellow;}
+}
+
+/* Standard syntax */
+@keyframes showmenu {
+    from {opacity: 0%}
+    to {opacity: 100%;
+        background-color: yellow;}
+}
+

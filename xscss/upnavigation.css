@@ -1,0 +1,106 @@
+/* SASS VARIABLES: ***** These variable assignments extend until "End Of Variables" */
+/* These variables only show in the mainstyles.scss file */
+/* END OF VARIABLES **** SASS VARIABLES ENDING */
+* {
+  margin: 0;
+  padding: 0;
+  border: 0; }
+
+#upnav {
+  position: fixed;
+  left: 0px;
+  bottom: 15px;
+  height: 50px;
+  background-color: black;
+  text-align: center;
+  line-height: 40px;
+  width: 100%;
+  padding-bottom: 5px; 
+  margin-bottom: 30px;
+  
+}
+
+#upnav > li {
+  color: white;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.8em;
+  background-color: black;
+  list-style-type: none;
+  float: left;
+  display: block;
+  margin: 0px 10px;
+  position: relative;
+  padding: 10px;
+  width: 100px; }
+
+/* End of bottom level of navigation */
+#upnav > li ul {
+  position: absolute;
+  bottom: 100%;
+  /* This style keeps it above the menu option. Leave it 100% Please */ }
+
+#upnav li:hover > ul {
+  display: block; }
+
+#upnav > li:hover {
+  /* Showing "drop up" menu on hover */
+  -moz-border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -webkit-transition: all 0.2s;
+  -moz-transition: all 0.2s;
+  -ms-transition: all 0.2s;
+  -o-transition: all 0.2s;
+  transition: all 0.2s; }
+
+#upnav li ul {
+  margin: 0px;
+  padding: 0px;
+  display: none; }
+
+#upnav li ul li {
+  color: white;
+  font-family: "Oswald", sans-serif;
+  font-size: 0.8em;
+  background-color: #282828;
+  list-style: none;
+  width: 100%;
+  float: left; }
+
+/* Top of navigation, with anchor below */
+#upnav li ul li a {
+  display: block;
+  padding: 5px 10px;
+  color: #bdb49f;
+  text-decoration: none;
+  transition: .3s background-color;
+  transition: .3s padding; }
+
+#upnav li ul li:hover a {
+  background-color: #607b8b; }
+
+#upnav li span {
+  cursor: pointer;
+  margin: 0px 10px;
+  font-weight: bold; }
+
+#upfooter {
+  font: "Oswald", sans-serif;
+  font-size: 0.8em;
+  position: fixed;
+  bottom: 0px;
+  height: auto;
+  color: white;
+  background-color: black;
+  text-align: center;
+  line-height: auto;
+  width: 100%; }
+
+#upfooter p {
+  color: white;
+  padding: 5px; }
+
+#upfooter a {
+  color: white;
+  text-align: left; }
+
+
